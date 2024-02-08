@@ -1,4 +1,3 @@
-# Health Dashboard | Server
 An experiment with displaying basic server health metrics in a single window.
 - only key metrics to understand if server is healthy or not
 - metrics pulled asynchronously every 3 seconds
