@@ -1,4 +1,3 @@
-# Server Dashboard
 **WORK IN PROGRESS / STILL AN EXPERIMENT**
 
 Display crucial server health metrics in one view:
