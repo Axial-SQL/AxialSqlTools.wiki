@@ -1,0 +1,29 @@
+The [Microsoft ScriptDOM](https://github.com/microsoft/SqlScriptDOM) library, which comes with SSMS as well, enables the parsing, validation, and formatting of **any** T-SQL code.
+
+It's strange that Microsoft doesn't make the formatting feature available in SSMS by default, but we're addressing that issue here.
+
+The standard `SqlScriptGenerator` generates code with several aspects that I find inconvenient, and I've made additional formatting adjustments to address these:
+1) The second table in the JOIN statement will be on the same line.
+2) The ON clause of the JOIN will be indented by 4 spaces.
+3) CROSS APPLY/JOIN statements will start on a new line and be indented by 4 spaces.
+4) For CASE WHEN .. THEN .. ELSE .. END statements:
+   - WHEN will start on a new line and be indented by 4 spaces.
+   - THEN will start on a new line and be indented by 8 spaces.
+   - ELSE will start on a new line and be indented by 4 spaces.
+   - END will start on a new line.
+
+_Do you have more ideas what can be done better? Let me know._
+
+These changes are made through the query tree object, ensuring compatibility with any code. 
+**You need to opt-in for these additional code transformations in the settings.** 
+If the additional transformations result in an error, the output will revert to the default scripting.
+
+## Example
+### The source query text:
+![query-format-source-query](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/a700d7f9-6be7-4496-95a4-6b190bf3a9e6)
+
+### The default `SqlScriptGenerator` output:
+![query-format-default](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/ed33e721-ea8f-4fbe-83c4-d32d764e1c9c)
+
+### The output with additional transformations:
+![query-format-additional-changes](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/7997ac07-2b34-4123-9bde-56d7670d981d)
