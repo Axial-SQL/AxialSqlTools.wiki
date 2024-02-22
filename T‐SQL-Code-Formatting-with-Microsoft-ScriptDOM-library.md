@@ -8,7 +8,7 @@ The standard `SqlScriptGenerator` generates code with several aspects that I fin
 3) CROSS APPLY/JOIN statements will start on a new line and be indented by 4 spaces.
 4) For CASE WHEN .. THEN .. ELSE .. END statements:
    - WHEN will start on a new line and be indented by 4 spaces.
-   - THEN will start on a new line and be indented by 8 spaces.
+   - THEN will start on a new line and be indented by 8 spaces. The inner statement will be uniformly indented to the left.
    - ELSE will start on a new line and be indented by 4 spaces.
    - END will start on a new line.
 
