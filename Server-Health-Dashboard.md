@@ -4,7 +4,7 @@
 - Alerts with a "blinking" tab title for immediate attention to issues.
 - Provides quick access links for detailed diagnostic queries.
 
-![image](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/ec097169-3882-47e7-b602-f5bfb7e7deda)
+![image](https://github.com/user-attachments/assets/8402e273-176d-48bf-a1fe-06fe238c6209)
 
 ## A Quick Overview of Backup Cadence
 ![database-backups-history](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/bfd597c7-11b7-4724-9609-8bb10b61c987)
