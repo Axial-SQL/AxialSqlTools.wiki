@@ -16,3 +16,6 @@ Export the current Grid results directly into Excel file.
 ![quick-export-to-excel-confirmation](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/eda81aa6-c527-45ed-85db-d8e9c5a8625b)
 
 ![quick-export-to-excel-result](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/1c4905a5-fbdd-4a1c-aace-034a7d26c32a)
+
+![image](https://github.com/user-attachments/assets/90e1ee7f-f21a-420e-8bf0-424b88f65c31)
+
