@@ -3,7 +3,11 @@ Export the current Grid results directly into Excel file.
 - Dates are exported as text strings to preserve formatting.
 - Each set of results is allocated to its own worksheet.
 - NULL values are exported as empty strings.
-- Boolean values are represented as TRUE/FALSE
+- Boolean values are represented as TRUE/FALSE (can be changed to 1/0 in settings)
+- AutoFilter can be applied to the header row
+- Source query text can be included 
+
+![image](https://github.com/user-attachments/assets/243048d9-ea60-4117-9fbe-f6e20e479575)
 
 ![quick-export-to-excel](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/286f704c-67ab-42a0-ba4c-fcd447abc1da)
 
