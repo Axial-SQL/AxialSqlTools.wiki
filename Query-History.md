@@ -1,7 +1,7 @@
 A detailed log of executed queries, enabling auditing, tracking, and easy retrieval of past executions.
 
 A basic UI to access recent queries:
-![image](https://github.com/user-attachments/assets/b80c430d-61be-4506-aba6-8d3eb5f6ae95)
+![image](https://github.com/user-attachments/assets/309c028d-2b41-4713-b3eb-cc5c000eea70)
 
 Source table:
 ![image](https://github.com/user-attachments/assets/1b14f63a-500c-4398-8268-38a40bd58e0f)
