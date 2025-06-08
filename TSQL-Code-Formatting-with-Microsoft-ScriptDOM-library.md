@@ -12,9 +12,10 @@ The standard `SqlScriptGenerator` generates code with several aspects that I fin
    - ELSE will start on a new line and be indented by 4 spaces.
    - END will start on a new line.
 5) Add new line between statements inside code blocks.
-6) Break sproc parameters per line then there is more than 1 paramaters.
+6) Break sproc parameters per line then there is more than 1 parameters.
+7) Always upper-case built-in functions.
 
-![image](https://github.com/user-attachments/assets/997939dd-4be3-424c-b6b0-6cb49eb0754c)
+![image](https://github.com/user-attachments/assets/46bf438f-4dcb-429a-84b5-e377b241d444)
 
 _Do you have more ideas what can be done better? Let me know._
 
