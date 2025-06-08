@@ -8,4 +8,4 @@ Source table:
 
 The target connection and table name are configured in the settings.
 Leave the table name empty to use the default "dbo.QueryHistory".
-![image](https://github.com/user-attachments/assets/2f455647-7950-4d0d-8606-1c19e846d14a)
+![image](https://github.com/user-attachments/assets/a210a7e8-84ec-431c-b40d-8088d97f6597)
