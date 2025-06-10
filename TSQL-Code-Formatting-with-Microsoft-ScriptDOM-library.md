@@ -14,8 +14,9 @@ The standard `SqlScriptGenerator` generates code with several aspects that I fin
 5) Add new line between statements inside code blocks.
 6) Break sproc parameters per line then there is more than 1 parameters.
 7) Always upper-case built-in functions.
+8) Unindent BEGIN..END code blocks
 
-![image](https://github.com/user-attachments/assets/46bf438f-4dcb-429a-84b5-e377b241d444)
+![image](https://github.com/user-attachments/assets/79214f9c-7b9c-48d2-9fb6-8b485ba8c4a7)
 
 _Do you have more ideas what can be done better? Let me know._
 
