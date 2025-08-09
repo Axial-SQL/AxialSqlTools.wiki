@@ -11,4 +11,4 @@ The target connection and table name are set in the extension settings.
 * The table is created automatically on the first insert, unless permissions prevent it.
 * If the login lacks create permissions, you can create the table manually in advance.
 
-![image](https://github.com/user-attachments/assets/a210a7e8-84ec-431c-b40d-8088d97f6597)
+<img alt="image" src="https://github.com/user-attachments/assets/6be9b782-d694-4669-94c8-05ceb80ff00f" />
