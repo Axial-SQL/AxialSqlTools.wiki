@@ -3,3 +3,10 @@ A basic, manually triggered source control tool for SQL Server. Scripts all obje
 <img alt="image" src="https://github.com/user-attachments/assets/71e1264f-6d2f-4b77-b125-fa2c7555205b" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/0655555d-b47e-4509-a3cd-8ff52bf8de09" />
+
+
+Object deletions are handled individually.
+
+<img alt="image" src="https://github.com/user-attachments/assets/30a9deae-6b1f-4fa2-9842-c2cd093ac4bf" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/8ebd94d2-c1a1-4e7d-835d-62da6555c1e6" />
