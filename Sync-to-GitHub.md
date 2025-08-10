@@ -10,3 +10,9 @@ Object deletions are handled individually.
 <img alt="image" src="https://github.com/user-attachments/assets/30a9deae-6b1f-4fa2-9842-c2cd093ac4bf" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/8ebd94d2-c1a1-4e7d-835d-62da6555c1e6" />
+
+
+## How to create a token?
+Navigate to [personal-access-tokens](https://github.com/settings/personal-access-tokens). <br/>
+Create a new token with access to a selected repo and grant two permissions:<br/>
+<img  alt="image" src="https://github.com/user-attachments/assets/a91515f8-3536-46b6-aebb-baa554dab334" />
