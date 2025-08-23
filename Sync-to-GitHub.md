@@ -3,14 +3,17 @@
 > This feature is in **alpha stage**. Expect breaking changes, incomplete features, and possible bugs.  
 
 
-A basic, manually triggered source control tool for SQL Server. Scripts all objects from selected databases and commits them to a GitHub repository, making it easy to track DDL changes over time.
+A basic, manually triggered "source control" tool for SQL Server. Scripts all objects from selected databases and commits them to a GitHub repository, making it easy to track DDL changes over time.
 
-<img alt="image" src="https://github.com/user-attachments/assets/71e1264f-6d2f-4b77-b125-fa2c7555205b" />
+Database schemas are extracted with [DacFx](https://github.com/microsoft/DacFx) to ensure complete coverage of objects, while additional settings are exported manually.
+
+<img alt="image" src="https://github.com/user-attachments/assets/20d38dd4-4cf2-40cc-8cd4-47b4ce8f23dd" />
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/0655555d-b47e-4509-a3cd-8ff52bf8de09" />
 
 
-Object deletions are handled individually.
+Object deletions are handled individually because current API doesn't allow me to do it in a single commit.
 
 <img alt="image" src="https://github.com/user-attachments/assets/30a9deae-6b1f-4fa2-9842-c2cd093ac4bf" />
 
