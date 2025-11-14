@@ -4,7 +4,7 @@ The Schema Compare window recreates Visual Studio's SQL schema comparison experi
  
 ## Key capabilities
  
-- **One-click source/target selection** – Pick whichever databases are highlighted in Object Explorer via `ScriptFactoryAccess.GetCurrentConnectionInfoFromObjectExplorer()` and load their connection metadata directly into the tool.
+- **One-click source/target selection** – Pick whichever databases are highlighted in Object Explorer and load their connection metadata directly into the tool.
 - **Async schema comparison** – Kick off a `SchemaComparison` job that uses `SchemaCompareDatabaseEndpoint` objects for the selected connections, then asynchronously aggregates all detected `SchemaDifference` records.
 - **Actionable difference grid** – Quickly scan the results grid, which displays the `Name`, `DifferenceType`, `UpdateAction`, and friendly Source/Target object identifiers for each change.
 - **Per-object T-SQL previews** – Selecting a row renders the source and target T-SQL definitions side by side through DiffPlex so it is easy to understand exactly what will be kept or removed.
