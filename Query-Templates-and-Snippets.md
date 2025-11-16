@@ -12,7 +12,7 @@ This component provides quick access to frequently used queries. Two different i
 ## Snippets
 - Snippets are not part of the menu.
 - When a snippet keyword is entered (e.g., typing "conn" for a file named "conn.sql") and the Enter key is pressed, the keyword is replaced with the corresponding query text.
-- The snippet key-word must be the only word in the line.
+- The snippet keyword must be the only word in the line.
 - Depends on the settings, the replacement will be done on Enter or Shift+Enter.
 
 <img alt="image" src="https://github.com/user-attachments/assets/1c31637f-39c4-4f4a-93cc-55c9675e4fa1" />
