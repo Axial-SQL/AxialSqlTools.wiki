@@ -14,7 +14,7 @@ This command copies the active query window contents with syntax colors and font
 
 <img width="874" height="427" alt="image" src="https://github.com/user-attachments/assets/30be6e7a-2aff-4917-b384-9bc48312b83f" />
 
-### Word result:
+### Word result (no changes - the default SSMS behavior):
 
 <img width="865" height="457" alt="image" src="https://github.com/user-attachments/assets/3e95d1e4-05da-4047-9fd7-e47cb038f01b" />
 
