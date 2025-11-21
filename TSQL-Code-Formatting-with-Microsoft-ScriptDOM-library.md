@@ -36,3 +36,6 @@ If the additional transformations result in an error, the output will revert to 
 
 ### The output with additional transformations:
 ![query-format-additional-changes](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/7997ac07-2b34-4123-9bde-56d7670d981d)
+
+### Hold Shirt to select format option in specific cases:
+<img width="936" height="458" alt="image" src="https://github.com/user-attachments/assets/d8e1c765-7f91-4c04-8e13-e32755a42aca" />
