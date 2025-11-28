@@ -1,5 +1,8 @@
+Export the current Grid results directly into Google Sheets.
 
+<img width="672" height="295" alt="image" src="https://github.com/user-attachments/assets/fd7700b0-1ed4-4daf-9a41-d7e01b3c91b8" />
 
+<img width="900" height="540" alt="image" src="https://github.com/user-attachments/assets/43fc8958-ecfd-40ce-8958-89f702c3a31a" />
 
 # Google Sheets Export Setup
  
@@ -7,7 +10,7 @@ Use these steps to allow the extention to export query results to Google Sheets 
  
 ## 1. Create a Google Cloud project
 1. Visit [https://console.cloud.google.com/projectcreate](https://console.cloud.google.com/projectcreate).
-2. Enter a project name (for example, **AxialSheetsExport**) and create the project.
+2. Enter a project name (for example, **AxialSqlToolsSheetsExport**) and create the project.
 3. Switch to the new project from the project picker.
  
 ## 2. Enable the Google Sheets API
