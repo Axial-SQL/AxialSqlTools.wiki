@@ -5,7 +5,7 @@ It's strange that Microsoft doesn't make the formatting feature available in SSM
 The standard `SqlScriptGenerator` generates code with several aspects that I find inconvenient, and I've made additional formatting adjustments to address these:
 1) The second table in the JOIN statement will be on the same line.
 2) The ON clause of the JOIN will be indented by 4 spaces.
-3) CROSS APPLY/JOIN statements will start on a new line and be indented by 4 spaces.
+3) `CROSS/OUTER APPLY/JOIN` statements will start on a new line and be indented by 4 spaces.
 4) For CASE WHEN .. THEN .. ELSE .. END statements:
    - WHEN will start on a new line and be indented by 4 spaces.
    - THEN will start on a new line and be indented by 8 spaces. The inner statement will be uniformly indented to the left.
