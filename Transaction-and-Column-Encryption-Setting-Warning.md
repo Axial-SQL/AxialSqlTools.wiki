@@ -39,3 +39,5 @@ FROM     sys.master_files AS f WITH (NOLOCK) CROSS APPLY sys.dm_os_volume_stats(
 ORDER BY vs.volume_mount_point
 OPTION (RECOMPILE);
 ```
+
+[I shared practical experience working with Always Encrypted at PASS 2022](https://github.com/alex-bochkov/pass-summit-2022-always-encrypted).
