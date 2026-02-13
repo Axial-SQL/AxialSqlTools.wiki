@@ -20,7 +20,7 @@ C:\Users\<user>\AppData\Local\Microsoft\SSMS\22.0_<id>\Extensions
 
 ### Install for all users
 
-Run VS Installer in elevated PowerShell session follow similar steps:
+Run VS Installer in elevated PowerShell session following similar steps:
 
 ```powershell
 cd "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE"
