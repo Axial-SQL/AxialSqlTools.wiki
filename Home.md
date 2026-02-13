@@ -26,7 +26,7 @@ To uninstall the extension:
 2. Navigate to the SSMS IDE directory:
 
 ```
-C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE
+cd "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE"
 ```
 
 3. Run the following command:
