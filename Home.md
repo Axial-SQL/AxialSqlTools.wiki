@@ -1,6 +1,6 @@
 # Installation
 
-1. Download the `.zip` file from the most recent published release.
+1. Download the `.zip` file from the most recent published [release](https://github.com/Axial-SQL/AxialSqlTools/releases).
 2. Extract the archive to a local folder, for example your Desktop.
 3. Run `AxialSqlTools.vsix`.
 4. Follow the installer prompts.
