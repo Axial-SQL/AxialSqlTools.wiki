@@ -10,6 +10,9 @@ No administrative permissions are required.
 After installation, the extension is located in:
 
 ```
+# When installed by an administrator:
+C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\Extensions
+# When installed by a user without administrator permissions:
 C:\Users\<user>\AppData\Local\Microsoft\SSMS\22.0_<id>\Extensions
 ```
 
@@ -18,16 +21,6 @@ C:\Users\<user>\AppData\Local\Microsoft\SSMS\22.0_<id>\Extensions
 <img width="436" height="332" alt="image" src="https://github.com/user-attachments/assets/fd8226a1-6dea-404a-bad2-495317294775" />
 <img width="436" height="332" alt="image" src="https://github.com/user-attachments/assets/e90e1427-ec6c-45fd-9fbb-99bf13c4ad37" />
 
-### Install for all users
-
-Run VS Installer in elevated PowerShell session following similar steps:
-
-```powershell
-cd "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE"
-.\VSIXInstaller.exe /admin "C:\<path to vsix>\AxialSqlTools.vsix"
-```
-
-The extension will be installed in `C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\Extensions` folder.
 
 # Removal
 
@@ -44,9 +37,6 @@ cd "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\I
 
 ``` powershell
 .\VSIXInstaller.exe /u:AxialSqlTools
-
-# Remove it for all users
-#.\VSIXInstaller.exe /admin /u:AxialSqlTools
 ```
 
 ### Removal Screenshot
