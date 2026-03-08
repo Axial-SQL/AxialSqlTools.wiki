@@ -1,3 +1,7 @@
+> [!WARNING]  
+> # Remove Manually Installed Versions First
+> If a previous version of the extension was installed manually (by copying files into the SSMS Extensions directory), it must be removed before installing the `.vsix` package. Failing to do this can cause the installer to detect the extension incorrectly or prevent the new version from loading.
+
 # Installation
 
 1. Download the `.zip` file from the most recent published [release](https://github.com/Axial-SQL/AxialSqlTools/releases).
