@@ -1,8 +1,3 @@
-> **⚠️ Alpha Notice**
-> 
-> This feature is in **alpha stage**. Expect breaking changes, incomplete features, and possible bugs.  
-
-
 A basic, manually triggered "source control" tool for SQL Server. Scripts all objects from selected databases and commits them to a GitHub repository, making it easy to track DDL changes over time.
 
 Database schemas are extracted with [DacFx](https://github.com/microsoft/DacFx) to ensure complete coverage of objects, while additional settings are exported manually.
