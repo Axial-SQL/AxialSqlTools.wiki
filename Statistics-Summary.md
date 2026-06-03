@@ -2,7 +2,7 @@ Statistics Summary makes `SET STATISTICS IO` output much easier to read. Instead
 
 If `SET STATISTICS TIME` is also enabled, the window includes CPU time and elapsed time as part of the summary.
 
-<img src="https://github.com/user-attachments/assets/cc1a46b0-4b4d-4bf7-806d-6dae91b8ff81" />
+<img src="https://github.com/user-attachments/assets/4c96ccbc-06ee-46dc-ae80-d70a27109282" />
 
 ## What it shows
 
