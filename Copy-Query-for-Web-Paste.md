@@ -1,3 +1,9 @@
+Deprecated as this has been solved with the preview feature.
+
+<img width="489" height="62" alt="image" src="https://github.com/user-attachments/assets/86b897db-3700-472d-8087-a504556e056b" />
+
+
+-----------
 This command copies the active query window contents with syntax colors and font styling so you can paste directly into HTML-aware clients such as Outlook Web Access (OWA), GMail, and other rich editors.
 
 - Working with clipboard is tricky - I still don't understand what made it work stable while before it couldn't write to buffer reliably. 
