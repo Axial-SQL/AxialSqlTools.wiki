@@ -6,13 +6,5 @@
 
 ![image](https://github.com/user-attachments/assets/8402e273-176d-48bf-a1fe-06fe238c6209)
 
-## A Quick Overview of Backup Cadence
-![database-backups-history](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/bfd597c7-11b7-4724-9609-8bb10b61c987)
-
-![missed-backups](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/86188532-c928-4ed3-95e5-ea3604c47b9d)
-
-
-## A Quick Overview of the Agent Job Cadence
-![failed-jobs](https://github.com/Axial-SQL/AxialSqlTools/assets/13791336/c75952b6-18ac-4a2b-aec6-972858ce2e1d)
-
+<img width="1502" height="761" alt="image" src="https://github.com/user-attachments/assets/640fdd04-eba1-4661-877d-90f46d311201" />
 
