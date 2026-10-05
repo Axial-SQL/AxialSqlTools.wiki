@@ -31,3 +31,6 @@ Before a command is saved, Quick Manage checks that the same step still exists a
 Dates and times are shown in the SQL Server's local time. SQL Agent's cached next-run values can lag schedule edits, so the next-run time is an estimate. Job status is a snapshot, and a start or stop request can take time to appear in the next refresh.
 
 Quick Manage uses the selected Object Explorer connection and does not elevate permissions. Viewing full commands and safely saving edits requires SELECT access to `msdb.dbo.sysjobsteps` and `msdb.dbo.sysjobs_view`; execution messages use `msdb.dbo.sysjobhistory`. Job actions also require the usual SQL Server Agent permissions. Sysadmin accounts satisfy these requirements. Permission failures and unavailable Agent status are reported in the window.
+
+<img width="1083" height="669" alt="image" src="https://github.com/user-attachments/assets/bcfa706e-c8cd-425e-8626-d7f856c33008" />
+
