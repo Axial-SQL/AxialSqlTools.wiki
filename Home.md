@@ -22,8 +22,8 @@ C:\Users\<user>\AppData\Local\Microsoft\SSMS\22.0_<id>\Extensions
 
 ### Installation Screenshots
 
-<img width="436" height="332" alt="image" src="https://github.com/user-attachments/assets/fd8226a1-6dea-404a-bad2-495317294775" />
-<img width="436" height="332" alt="image" src="https://github.com/user-attachments/assets/e90e1427-ec6c-45fd-9fbb-99bf13c4ad37" />
+<img width="455" height="351" alt="image" src="https://github.com/user-attachments/assets/7a64194c-8f67-41b2-8223-0bbcd9da8d20" />
+<img width="455" height="351" alt="image" src="https://github.com/user-attachments/assets/a2a0a483-faf5-41b2-97d5-cc6a9f6081eb" />
 
 
 # Removal
